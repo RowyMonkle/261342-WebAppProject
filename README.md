@@ -1,5 +1,5 @@
 # Stella — E-Commerce Web Application
-*Built as part of the FFundamentals of Database Systems course (261342), Chiang Mai University.*
+*Built as part of the Fundamentals of Database Systems course (261342), Chiang Mai University.*
 
 Stella is a full-stack e-commerce web application built with Laravel 12, developed as an academic hands-on project to simulate how a real online marketplace works, from product browsing through to order fulfillment and payment. The goal was to touch as many real-world backend concepts as possible in one codebase: role-based access, transactional stock management, a multi-step order flow, cloud image storage, and production deployment.
 
